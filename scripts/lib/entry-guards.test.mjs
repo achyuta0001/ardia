@@ -37,6 +37,7 @@ const GUARDED = [
   "scripts/lib/worktree-deps.mjs",
   "scripts/build/linux/drm-check.mjs",
   "scripts/dev/verify-packaged-features.mjs",
+  "tools/checks/telemetry-schema-check.mjs",
   "scripts/dev/ui-preview.mjs",
   "scripts/perf/desktop/cpu-pressure.mjs",
   "engine/scripts/pgo/merge.mjs",
